@@ -210,8 +210,6 @@ const img=box&&box.querySelector('img');
 if(box&&img){
   const cv=document.createElement('canvas');box.appendChild(cv);
   const hint=document.createElement('div');hint.className='hint';
-  hint.innerHTML=FINE?'Før musen over mig og se <b>koden</b>':'Tryk på portrættet og se <b>koden</b>';
-  box.appendChild(hint);
   const ctx=cv.getContext('2d');
   let ascii=null,W=0,H=0,dpr=1;
   const RAMP=' .:-=+<>/{}01#@';
